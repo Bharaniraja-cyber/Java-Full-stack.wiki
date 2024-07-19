@@ -1,5 +1,3 @@
-# HTML
-
 <h2>Basic HTML Commands</h2>
 
 ![Screenshot 2024-07-19 102155](https://github.com/user-attachments/assets/223134d3-fd88-4845-84aa-ad91de51c9bc)
