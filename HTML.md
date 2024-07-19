@@ -15,3 +15,13 @@
 <h2>Registration Page</h2>
 
 ![Screenshot 2024-07-19 122305](https://github.com/user-attachments/assets/bd1e0088-34ad-4e46-adcc-9762d127ce35)
+
+## Using frameset
+
+![Screenshot 2024-07-19 161729](https://github.com/user-attachments/assets/926ab277-d49c-4ba3-a1fa-186f87bf3d33)
+![Screenshot 2024-07-19 161805](https://github.com/user-attachments/assets/47ef372a-c19f-4aa0-b321-691c6bda57b6)
+
+##  Using iframe
+
+![Screenshot 2024-07-19 161703](https://github.com/user-attachments/assets/c6de0a17-2248-449e-b79d-0a05e0f61dfb)
+![Screenshot 2024-07-19 161841](https://github.com/user-attachments/assets/7c115d0f-dbc7-40d4-b08b-89a980a34740)
