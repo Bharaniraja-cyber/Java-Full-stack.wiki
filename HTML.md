@@ -1,5 +1,3 @@
-# Welcome to the Java-Full-stack wiki!
-
 # HTML
 
 <h2>Basic HTML Commands</h2>
