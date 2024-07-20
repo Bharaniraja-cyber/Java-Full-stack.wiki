@@ -41,3 +41,10 @@
 ## Video & Audio
 
 ![Screenshot 2024-07-20 115734](https://github.com/user-attachments/assets/63007eed-daf6-4fc7-9be4-30492228f100)
+
+# Styles are updated for above
+
+![Screenshot 2024-07-20 161406](https://github.com/user-attachments/assets/30eaf0e0-84b4-412d-8386-7ff1c346b506)
+![Screenshot 2024-07-20 161416](https://github.com/user-attachments/assets/bd63c6de-3a23-479b-b076-77dc936f4753)
+![Screenshot 2024-07-20 161356](https://github.com/user-attachments/assets/b06e7e45-8325-4c95-abd4-67e15426a425)
+
