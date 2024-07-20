@@ -25,3 +25,19 @@
 
 ![Screenshot 2024-07-19 161703](https://github.com/user-attachments/assets/c6de0a17-2248-449e-b79d-0a05e0f61dfb)
 ![Screenshot 2024-07-19 161841](https://github.com/user-attachments/assets/7c115d0f-dbc7-40d4-b08b-89a980a34740)
+
+## imageview
+
+![Screenshot 2024-07-20 115615](https://github.com/user-attachments/assets/fdf57d71-eeef-477f-8677-e7b44fa207b5)
+
+## List( ordered list & unordered list)
+
+![Screenshot 2024-07-20 115632](https://github.com/user-attachments/assets/32897e20-86a8-4b3b-82b2-c83ec67c69a2)
+
+## Table
+
+![Screenshot 2024-07-20 115646](https://github.com/user-attachments/assets/ea5c7670-d495-4d8f-9dfe-6eea0f308603)
+
+## Video & Audio
+
+![Screenshot 2024-07-20 115734](https://github.com/user-attachments/assets/63007eed-daf6-4fc7-9be4-30492228f100)
