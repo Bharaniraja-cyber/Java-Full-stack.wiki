@@ -1,8 +1,12 @@
-# Styles are updated 
+# CSS Lab Assignment
 
 ![Screenshot 2024-07-20 161406](https://github.com/user-attachments/assets/30eaf0e0-84b4-412d-8386-7ff1c346b506)
 ![Screenshot 2024-07-20 161416](https://github.com/user-attachments/assets/bd63c6de-3a23-479b-b076-77dc936f4753)
 ![Screenshot 2024-07-20 161356](https://github.com/user-attachments/assets/b06e7e45-8325-4c95-abd4-67e15426a425)
+![Screenshot 2024-07-22 111722](https://github.com/user-attachments/assets/f0be4574-e66a-4e17-a788-1b7fa30c4a98)
+![Screenshot 2024-07-22 111709](https://github.com/user-attachments/assets/339ab30d-abcd-4a07-806e-74b0ce2dad73)
+![Screenshot 2024-07-22 111657](https://github.com/user-attachments/assets/da08bc76-7b97-4dea-82e5-729cc184fbda)
+
 
 <h2>Basic HTML page</h2>
 
