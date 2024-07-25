@@ -1,9 +1,10 @@
-# CALCULATOU (demo)
+# CALCULATOR (demo)
 
 https://github.com/user-attachments/assets/fa4e7139-da97-4857-b712-53163bb59b9d
 
 
 # CSS Lab Assignment
+
 
 ![Screenshot 2024-07-20 161406](https://github.com/user-attachments/assets/30eaf0e0-84b4-412d-8386-7ff1c346b506)
 ![Screenshot 2024-07-20 161416](https://github.com/user-attachments/assets/bd63c6de-3a23-479b-b076-77dc936f4753)
